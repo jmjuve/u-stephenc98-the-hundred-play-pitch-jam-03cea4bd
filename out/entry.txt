@@ -1,0 +1,4 @@
+Name: Last Train Home
+Hook: You play the conductor of the last train out of town, seating strangers who each hate one thing about their seat.
+Core loop: In the first 30 seconds you meet three passengers, learn what each one refuses to sit next to, and seat them all before the train pulls out.
+Why replay: Every night deals a new route, new passengers, and new seating rules, so no two journeys - and no two disasters - ever repeat.
